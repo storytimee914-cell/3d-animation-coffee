@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Menu - Nothing Before Coffee</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Sora:wght@600&amp;family=Space+Grotesk:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary": "#ffb77b",
+                      "on-secondary-fixed": "#2e1500",
+                      "on-tertiary-fixed": "#281810",
+                      "on-secondary-fixed-variant": "#6d3a00",
+                      "on-primary-fixed": "#261a00",
+                      "primary-container": "#ffbf00",
+                      "on-secondary-container": "#ffb270",
+                      "on-secondary": "#4d2700",
+                      "surface-container-high": "#2a2a2a",
+                      "surface-container-lowest": "#0e0e0e",
+                      "inverse-on-surface": "#313030",
+                      "tertiary-fixed": "#fbdcce",
+                      "on-error": "#690005",
+                      "surface-dim": "#131313",
+                      "secondary-fixed": "#ffdcc2",
+                      "on-tertiary-container": "#655045",
+                      "tertiary-fixed-dim": "#dec1b3",
+                      "surface-bright": "#3a3939",
+                      "primary-fixed-dim": "#fbbc00",
+                      "on-error-container": "#ffdad6",
+                      "error-container": "#93000a",
+                      "surface-tint": "#fbbc00",
+                      "on-background": "#e5e2e1",
+                      "primary-fixed": "#ffdfa0",
+                      "tertiary": "#fedfd1",
+                      "on-tertiary-fixed-variant": "#574238",
+                      "inverse-surface": "#e5e2e1",
+                      "surface-variant": "#353534",
+                      "tertiary-container": "#e0c3b6",
+                      "on-surface-variant": "#d4c5ab",
+                      "background": "#131313",
+                      "primary": "#ffe2ab",
+                      "surface-container-highest": "#353534",
+                      "surface-container": "#201f1f",
+                      "on-primary-container": "#6d5000",
+                      "error": "#ffb4ab",
+                      "outline-variant": "#504532",
+                      "inverse-primary": "#795900",
+                      "surface-container-low": "#1c1b1b",
+                      "outline": "#9c8f78",
+                      "surface": "#131313",
+                      "on-surface": "#e5e2e1",
+                      "secondary-container": "#7a4100",
+                      "secondary-fixed-dim": "#ffb77b",
+                      "on-primary": "#402d00",
+                      "on-tertiary": "#3f2c23",
+                      "on-primary-fixed-variant": "#5c4300"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "20px",
+                      "margin-desktop": "80px",
+                      "container-max": "1440px",
+                      "unit": "8px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "display-lg": ["Playfair Display"],
+                      "label-caps": ["Sora"],
+                      "body-lg": ["Space Grotesk"],
+                      "headline-md": ["Playfair Display"],
+                      "headline-xl-mobile": ["Playfair Display"],
+                      "headline-xl": ["Playfair Display"],
+                      "body-md": ["Space Grotesk"]
+              },
+              "fontSize": {
+                      "display-lg": ["84px", {"lineHeight": "90px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "headline-xl-mobile": ["42px", {"lineHeight": "48px", "fontWeight": "700"}],
+                      "headline-xl": ["60px", {"lineHeight": "68px", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[style*="FILL' 1"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Cinematic ambient fog */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(60, 42, 33, 0.1) 0%, transparent 70%);
+            z-index: -1;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen relative overflow-x-hidden pt-32">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-8 py-3 bg-surface/60 backdrop-blur-2xl border border-outline-variant/20 shadow-2xl shadow-on-secondary-fixed/5 floating-nav rounded-full mx-auto mt-6 w-[95%] max-w-7xl">
+<div class="font-display-lg text-headline-md text-primary drop-shadow-[0_0_8px_rgba(255,191,0,0.4)]">
+            Nothing Before Coffee
+        </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant/80 hover:text-primary transition-colors duration-500 font-label-caps text-label-caps hover:bg-surface-variant/30 hover:backdrop-blur-3xl transition-all duration-700 px-4 py-2 rounded-full" href="index.html">Home</a>
+<a class="text-primary border-b-2 border-primary/50 shadow-[0_4px_10px_-2px_rgba(255,191,0,0.3)] font-label-caps text-label-caps hover:bg-surface-variant/30 hover:backdrop-blur-3xl transition-all duration-700 px-4 py-2 rounded-full" href="menu.html">Menu</a>
+<a class="text-on-surface-variant/80 hover:text-primary transition-colors duration-500 font-label-caps text-label-caps hover:bg-surface-variant/30 hover:backdrop-blur-3xl transition-all duration-700 px-4 py-2 rounded-full" href="experience.html">Experience</a>
+<a class="text-on-surface-variant/80 hover:text-primary transition-colors duration-500 font-label-caps text-label-caps hover:bg-surface-variant/30 hover:backdrop-blur-3xl transition-all duration-700 px-4 py-2 rounded-full" href="reviews.html">Reviews</a>
+<a class="text-on-surface-variant/80 hover:text-primary transition-colors duration-500 font-label-caps text-label-caps hover:bg-surface-variant/30 hover:backdrop-blur-3xl transition-all duration-700 px-4 py-2 rounded-full" href="our-story.html">Our Story</a>
+</div>
+<a href="home-reservation.html" class="bg-gradient-to-r from-secondary to-primary-container text-on-primary-fixed font-label-caps text-label-caps px-6 py-3 rounded-full hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(255,191,0,0.3)] transition-all duration-300 block text-center">
+            Visit Jodhpur
+</a>
+</nav>
+<main class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-12">
+<!-- Header Section -->
+<header class="text-center mb-24 relative">
+<h1 class="font-display-lg text-display-lg text-primary mb-6 drop-shadow-[0_0_15px_rgba(255,191,0,0.2)]">Elixir Menu</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Discover our interstellar blends and gravity-defying treats. Every cup is a meticulously crafted cinematic event.</p>
+<div class="h-px w-full max-w-3xl mx-auto mt-12 bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+</header>
+<!-- Menu Navigation (Floating Pills) -->
+<div class="flex flex-wrap justify-center gap-4 mb-16">
+<button class="px-6 py-3 rounded-full bg-surface-container border border-primary/50 text-primary font-label-caps text-label-caps shadow-[0_0_15px_rgba(255,191,0,0.2)] transition-all">All</button>
+<button class="px-6 py-3 rounded-full bg-surface-container/50 backdrop-blur-md border border-outline-variant/30 text-on-surface-variant hover:text-primary font-label-caps text-label-caps transition-all">Hot Coffees</button>
+<button class="px-6 py-3 rounded-full bg-surface-container/50 backdrop-blur-md border border-outline-variant/30 text-on-surface-variant hover:text-primary font-label-caps text-label-caps transition-all">Cold Coffees</button>
+<button class="px-6 py-3 rounded-full bg-surface-container/50 backdrop-blur-md border border-outline-variant/30 text-on-surface-variant hover:text-primary font-label-caps text-label-caps transition-all">Signature Specials</button>
+<button class="px-6 py-3 rounded-full bg-surface-container/50 backdrop-blur-md border border-outline-variant/30 text-on-surface-variant hover:text-primary font-label-caps text-label-caps transition-all">Food</button>
+</div>
+<!-- Hot Coffees Section -->
+<section class="mb-32">
+<h2 class="font-headline-xl text-headline-xl text-secondary mb-12 flex items-center gap-4">
+<span class="material-symbols-outlined text-4xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">local_cafe</span>
+                Hot Coffees
+            </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-gutter">
+<!-- Item 1 -->
+<div class="group relative bg-surface-container-high/40 backdrop-blur-[30px] rounded-2xl p-6 border-t border-l border-outline/30 shadow-[0_10px_40px_rgba(46,21,0,0.2)] hover:-translate-y-2 transition-all duration-500 overflow-hidden flex flex-col sm:flex-row gap-6">
+<div class="w-full sm:w-48 h-48 rounded-xl overflow-hidden relative shrink-0">
+<img alt="Spanish Latte" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A beautifully poured hot Spanish Latte in a minimalist clear glass mug, sitting on a sleek dark marble table. The lighting is cinematic and moody, with a soft warm amber glow highlighting the intricate latte art on the surface. The background is a deeply blurred luxury lounge setting with subtle neon accents, evoking a futuristic high-end cafe aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgGWtpoA3fuWaei9wiEOJmuo0h67t5wCn27AINX8Ui9gJwilLtLgC_hn4wajZZf49F63bebJZgZciH3IAx7-tqDwh9p87NLs68ElkeeNKs5zqQJacfT_5eBLCuGhrh8LcKAUESaE4mmehuNhI1SoSlWNs9g97wpYTTIw9Q9k7jNSjQG2XU2cjFkeREGTf2axfWUbQaYGQpvmeE3LDCxTS2EsAxFWmj9aNFVOOmxTRJvST_6MFy0yw56Cn0YX4_RS5ufjrPbELkwHS2"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent"></div>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Spanish Latte</h3>
+<span class="font-body-lg text-body-lg text-secondary bg-surface-container px-3 py-1 rounded-lg border border-secondary/20">₹240</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">A velvety blend of intense espresso and sweet condensed milk, creating a rich, caramel-like symphony. Served in our signature thermal-retaining glass.</p>
+<div class="flex gap-2">
+<span class="text-xs font-label-caps text-on-surface-variant bg-surface-container-lowest px-2 py-1 rounded border border-outline-variant/30">Sweet</span>
+<span class="text-xs font-label-caps text-on-surface-variant bg-surface-container-lowest px-2 py-1 rounded border border-outline-variant/30">Rich</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group relative bg-surface-container-high/40 backdrop-blur-[30px] rounded-2xl p-6 border-t border-l border-outline/30 shadow-[0_10px_40px_rgba(46,21,0,0.2)] hover:-translate-y-2 transition-all duration-500 overflow-hidden flex flex-col sm:flex-row gap-6">
+<div class="w-full sm:w-48 h-48 rounded-xl overflow-hidden relative shrink-0">
+<img alt="Hazelnut Cappuccino" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A steaming Hazelnut Cappuccino in a matte black ceramic cup, resting on a brushed copper saucer. The thick, frothy milk foam is dusted with cocoa powder in a geometric pattern. The scene is lit by dramatic, directional lighting that creates deep espresso-colored shadows and soft amber highlights, perfectly capturing the cinematic glassmorphism and luxury lounge vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjC5UnK1lM0SujhXMF2aXtOrMsnTRznBCSzkClHLSSEHQEfCPEgxfl497OASzOYBna-Cp4NcUDBX9hWQBmiiepkuPKl-EGd_9qfwGpwu1SLWu9NSnV4dtRM3DG0FZnD_PXnflHOEiddLqUWhc4VkDXLgshG_dn_-FzmTqjBdm1G-Rs3cQLjGiHlhOODK6SlhqtfGpeYb4qF9x97mHcCJSXSyYcOYk3MyAMY5h4dAKJacqpDq8gvF4fbccqfNC7grSbRXKm5ASE3gYx"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent"></div>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Hazelnut Cappuccino</h3>
+<span class="font-body-lg text-body-lg text-secondary bg-surface-container px-3 py-1 rounded-lg border border-secondary/20">₹220</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Perfectly extracted espresso cut with steamed milk and a thick layer of micro-foam, infused with premium roasted hazelnut essence.</p>
+<div class="flex gap-2">
+<span class="text-xs font-label-caps text-on-surface-variant bg-surface-container-lowest px-2 py-1 rounded border border-outline-variant/30">Nutty</span>
+<span class="text-xs font-label-caps text-on-surface-variant bg-surface-container-lowest px-2 py-1 rounded border border-outline-variant/30">Frothy</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-24 pb-12 px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter bg-surface-container-lowest full-width relative overflow-hidden border-t border-gradient-to-r from-transparent via-outline-variant to-transparent shadow-[0_-20px_50px_rgba(0,0,0,0.5)]">
+<div class="col-span-1 md:col-span-4 flex justify-between items-center mb-8 border-b border-outline-variant/20 pb-8">
+<div class="font-display-lg text-headline-xl text-primary drop-shadow-[0_0_15px_rgba(255,183,123,0.3)]">
+                Nothing Before Coffee
+            </div>
+<div class="flex gap-4">
+<!-- Social placeholders -->
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-variant/30 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+<div class="col-span-1 md:col-span-4 flex flex-col md:flex-row justify-between items-center gap-4 text-on-surface-variant font-body-md text-body-md">
+<p>© 2024 Nothing Before Coffee Jodhpur. Brewed Beyond Gravity.</p>
+<div class="flex gap-6">
+<a class="hover:text-primary transition-all duration-300 hover:translate-x-1 font-label-caps text-label-caps" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-all duration-300 hover:translate-x-1 font-label-caps text-label-caps" href="#">Terms of Service</a>
+<a class="hover:text-primary transition-all duration-300 hover:translate-x-1 font-label-caps text-label-caps" href="#">Sustainability</a>
+<a class="hover:text-primary transition-all duration-300 hover:translate-x-1 font-label-caps text-label-caps" href="#">Contact Us</a>
+</div>
+</div>
+</footer>
+</body></html>

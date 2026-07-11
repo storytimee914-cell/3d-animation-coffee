@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Brew Haven — Guest Experiences</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Sora:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;500;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#6d3a00",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-container": "#655045",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-container-highest": "#353534",
+                        "on-primary": "#402d00",
+                        "secondary-fixed-dim": "#ffb77b",
+                        "on-secondary": "#4d2700",
+                        "surface-tint": "#fbbc00",
+                        "surface-container-low": "#1c1b1b",
+                        "outline": "#9c8f78",
+                        "on-tertiary-fixed-variant": "#574238",
+                        "tertiary": "#fedfd1",
+                        "surface-dim": "#131313",
+                        "secondary-fixed": "#ffdcc2",
+                        "on-secondary-fixed": "#2e1500",
+                        "tertiary-fixed-dim": "#dec1b3",
+                        "inverse-primary": "#795900",
+                        "surface-container": "#201f1f",
+                        "on-tertiary": "#3f2c23",
+                        "on-tertiary-fixed": "#281810",
+                        "surface-bright": "#3a3939",
+                        "surface-variant": "#353534",
+                        "error-container": "#93000a",
+                        "inverse-on-surface": "#313030",
+                        "tertiary-container": "#e0c3b6",
+                        "primary-fixed-dim": "#fbbc00",
+                        "primary-fixed": "#ffdfa0",
+                        "outline-variant": "#504532",
+                        "on-primary-fixed": "#261a00",
+                        "secondary": "#ffb77b",
+                        "on-surface-variant": "#d4c5ab",
+                        "secondary-container": "#7a4100",
+                        "error": "#ffb4ab",
+                        "on-surface": "#e5e2e1",
+                        "on-error": "#690005",
+                        "on-primary-container": "#6d5000",
+                        "background": "#131313",
+                        "surface": "#131313",
+                        "on-background": "#e5e2e1",
+                        "surface-container-high": "#2a2a2a",
+                        "on-primary-fixed-variant": "#5c4300",
+                        "primary-container": "#ffbf00",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-secondary-container": "#ffb270",
+                        "tertiary-fixed": "#fbdcce",
+                        "primary": "#ffe2ab"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "xxl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline-xl-mobile": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-xl": ["Playfair Display"],
+                        "label-caps": ["Sora"],
+                        "body-lg": ["Space Grotesk"],
+                        "display-lg": ["Playfair Display"],
+                        "body-md": ["Space Grotesk"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(32, 31, 31, 0.4);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(156, 143, 120, 0.2);
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+        }
+        .rim-light {
+            box-shadow: inset 0 1px 1px 0 rgba(255, 226, 171, 0.1);
+        }
+        .amber-glow {
+            text-shadow: 0 0 10px rgba(255, 191, 0, 0.4);
+        }
+        .espresso-gradient {
+            background: radial-gradient(circle at top left, rgba(60, 42, 33, 0.15), transparent);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen font-body-md overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- Shared TopNavBar Component -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-8 py-3 floating-nav rounded-full mx-auto mt-6 w-[95%] max-w-7xl bg-surface/60 backdrop-blur-2xl border border-outline-variant/20 shadow-2xl shadow-on-secondary-fixed/5">
+    <div class="font-display-lg text-headline-md text-primary drop-shadow-[0_0_8px_rgba(255,191,0,0.4)]">
+        Nothing Before Coffee
+    </div>
+    <div class="hidden md:flex items-center space-x-8 font-label-caps text-label-caps">
+        <a class="text-on-surface-variant/80 hover:text-primary transition-colors duration-500 hover:bg-surface-variant/30 hover:backdrop-blur-3xl transition-all duration-700 px-4 py-2 rounded-full" href="index.html">Home</a>
+        <a class="text-on-surface-variant/80 hover:text-primary transition-colors duration-500 hover:bg-surface-variant/30 hover:backdrop-blur-3xl transition-all duration-700 px-4 py-2 rounded-full" href="menu.html">Menu</a>
+        <a class="text-on-surface-variant/80 hover:text-primary transition-colors duration-500 hover:bg-surface-variant/30 hover:backdrop-blur-3xl transition-all duration-700 px-4 py-2 rounded-full" href="experience.html">Experience</a>
+        <a class="text-primary border-b-2 border-primary/50 shadow-[0_4px_10px_-2px_rgba(255,191,0,0.3)] px-4 py-2" href="reviews.html">Reviews</a>
+        <a class="text-on-surface-variant/80 hover:text-primary transition-colors duration-500 hover:bg-surface-variant/30 hover:backdrop-blur-3xl transition-all duration-700 px-4 py-2 rounded-full" href="our-story.html">Our Story</a>
+    </div>
+    <div class="flex items-center space-x-4">
+        <button class="text-on-surface-variant hover:text-primary transition-colors neon-glow p-2 rounded-full bg-surface-container-high border border-outline-variant/30">
+            <span class="material-symbols-outlined" data-weight="fill" style="font-variation-settings: 'FILL' 1;">dark_mode</span>
+        </button>
+        <a href="home-reservation.html" class="bg-gradient-to-r from-secondary to-primary text-on-primary-fixed font-label-caps text-label-caps px-6 py-3 rounded-full neon-glow transition-all duration-500 block text-center">
+            Visit Jodhpur
+        </a>
+    </div>
+</nav>
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-[#131313] dark group/design-root overflow-x-hidden pt-32">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#4b4020] px-10 py-3 hidden">
+<div class="flex items-center gap-4 text-white">
+<div class="size-4">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.8261 30.5736C16.7203 29.8826 20.2244 29.4783 24 29.4783C27.7756 29.4783 31.2797 29.8826 34.1739 30.5736C36.9144 31.2278 39.9967 32.7669 41.3563 33.8352L24.8486 7.36089C24.4571 6.73303 23.5429 6.73303 23.1514 7.36089L6.64374 33.8352C8.00331 32.7669 11.0856 31.2278 13.8261 30.5736Z" fill="currentColor"></path>
+<path clip-rule="evenodd" d="M39.998 35.764C39.9944 35.7463 39.9875 35.7155 39.9748 35.6706C39.9436 35.5601 39.8949 35.4259 39.8346 35.2825C39.8168 35.2403 39.7989 35.1993 39.7813 35.1602C38.5103 34.2887 35.9788 33.0607 33.7095 32.5189C30.9875 31.8691 27.6413 31.4783 24 31.4783C20.3587 31.4783 17.0125 31.8691 14.2905 32.5189C12.0012 33.0654 9.44505 34.3104 8.18538 35.1832C8.17384 35.2075 8.16216 35.233 8.15052 35.2592C8.09919 35.3751 8.05721 35.4886 8.02977 35.589C8.00356 35.6848 8.00039 35.7333 8.00004 35.7388C8.00004 35.739 8 35.7393 8.00004 35.7388C8.00004 35.7641 8.0104 36.0767 8.68485 36.6314C9.34546 37.1746 10.4222 37.7531 11.9291 38.2772C14.9242 39.319 19.1919 40 24 40C28.8081 40 33.0758 39.319 36.0709 38.2772C37.5778 37.7531 38.6545 37.1746 39.3151 36.6314C39.9006 36.1499 39.9857 35.8511 39.998 35.764ZM4.95178 32.7688L21.4543 6.30267C22.6288 4.4191 25.3712 4.41909 26.5457 6.30267L43.0534 32.777C43.0709 32.8052 43.0878 32.8338 43.104 32.8629L41.3563 33.8352C43.104 32.8629 43.1038 32.8626 43.104 32.8629L43.1051 32.865L43.1065 32.8675L43.1101 32.8739L43.1199 32.8918C43.1276 32.906 43.1377 32.9246 43.1497 32.9473C43.1738 32.9925 43.2062 33.0545 43.244 33.1299C43.319 33.2792 43.4196 33.489 43.5217 33.7317C43.6901 34.1321 44 34.9311 44 35.7391C44 37.4427 43.003 38.7775 41.8558 39.7209C40.6947 40.6757 39.1354 41.4464 37.385 42.0552C33.8654 43.2794 29.133 44 24 44C18.867 44 14.1346 43.2794 10.615 42.0552C8.86463 41.4464 7.30529 40.6757 6.14419 39.7209C4.99695 38.7775 3.99999 37.4427 3.99999 35.7391C3.99999 34.8725 4.29264 34.0922 4.49321 33.6393C4.60375 33.3898 4.71348 33.1804 4.79687 33.0311C4.83898 32.9556 4.87547 32.8935 4.9035 32.8471C4.91754 32.8238 4.92954 32.8043 4.93916 32.7889L4.94662 32.777L4.95178 32.7688ZM35.9868 29.004L24 9.77997L12.0131 29.004C12.4661 28.8609 12.9179 28.7342 13.3617 28.6282C16.4281 27.8961 20.0901 27.4783 24 27.4783C27.9099 27.4783 31.5719 27.8961 34.6383 28.6282C35.082 28.7342 35.5339 28.8609 35.9868 29.004Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">The Brew Haven</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<label class="flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-[#cebe8d] flex border-none bg-[#4b4020] items-center justify-center pl-4 rounded-l-lg border-r-0" data-icon="MagnifyingGlass" data-size="24px" data-weight="regular">
+<svg fill="currentColor" height="24px" viewbox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-0 border-none bg-[#4b4020] focus:border-none h-full placeholder:text-[#cebe8d] px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search" value=""/>
+</div>
+</label>
+<div class="flex gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-[#4b4020] text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<div class="text-white" data-icon="Star" data-size="20px" data-weight="regular">
+<svg fill="currentColor" height="20px" viewbox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M239.2,97.29a16,16,0,0,0-13.81-11L166,81.17,142.72,25.81h0a15.95,15.95,0,0,0-29.44,0L90.07,81.17,30.61,86.32a16,16,0,0,0-9.11,28.06L66.61,153.8,53.09,212.34a16,16,0,0,0,23.84,17.34l51-31,51.11,31a16,16,0,0,0,23.84-17.34l-13.51-58.6,45.1-39.36A16,16,0,0,0,239.2,97.29Zm-15.22,5-45.1,39.36a16,16,0,0,0-5.08,15.71L187.35,216v0l-51.07-31a15.9,15.9,0,0,0-16.54,0l-51,31h0L82.2,157.4a16,16,0,0,0-5.08-15.71L32,102.35a.37.37,0,0,1,0-.09l59.44-5.14a16,16,0,0,0,13.35-9.75L128,32.08l23.2,55.29a16,16,0,0,0,13.35,9.75L224,102.26S224,102.32,224,102.33Z"></path>
+</svg>
+</div>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-[#4b4020] text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<div class="text-white" data-icon="Share" data-size="20px" data-weight="regular">
+<svg fill="currentColor" height="20px" viewbox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,109.66l-48,48a8,8,0,0,1-11.32-11.32L204.69,112H165a88,88,0,0,0-85.23,66,8,8,0,0,1-15.5-4A103.94,103.94,0,0,1,165,96h39.71L170.34,61.66a8,8,0,0,1,11.32-11.32l48,48A8,8,0,0,1,229.66,109.66ZM192,208H40V88a8,8,0,0,0-16,0V208a16,16,0,0,0,16,16H192a8,8,0,0,0,0-16Z"></path>
+</svg>
+</div>
+</button>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="A sophisticated close-up portrait of a professional coffee enthusiast in a dimly lit, high-end cafe environment. The lighting is warm and cinematic, highlighting the intricate details of their expression. The background features blurred holographic elements and glassmorphic textures consistent with a luxury anti-gravity lounge theme." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBdF3ObWs_7vIKAYBQCjTzuMANg4u10XmQoN0nRHb1fDoi5JpaQew_egpKAyap0ENxHBl3fh-yQWUw3XM023buXU7KT_cmT7J_X9LnbHRakUmDv7FVa4DZZLOEEL1D098TFX4vW4y8Ec96ZDdG2-duiUCRQqtH48Ni7_Pq7Qd712opLnDfzkhlPw20tdq-Rfx_0MiSheMguHuTrZQV0aukuo3bHbqCF1veB4pX4kc78o9CjV0KldnPB26tENn5bTARqcc0ta3DjCkqR");'></div>
+</div>
+</header>
+<div class="flex flex-wrap justify-between gap-3 p-4">
+<div class="flex min-w-72 flex-col gap-3">
+<p class="text-white text-4xl font-black font-headline-xl leading-tight tracking-[-0.033em]">Guest Experiences</p>
+<p class="text-[#cebe8d] font-body-lg text-base font-normal leading-normal">Discover why we're the city's favorite work-from-cafe destination.</p>
+</div>
+</div>
+<div class="flex flex-wrap gap-x-8 gap-y-6 p-4">
+<div class="flex flex-col gap-2">
+<p class="text-white text-4xl font-black leading-tight tracking-[-0.033em]">4.9</p>
+<div class="flex gap-0.5">
+<div class="text-[#ffbf00]" data-icon="Star" data-size="18px" data-weight="fill">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">Star</span>
+</div>
+<div class="text-[#ffbf00]" data-icon="Star" data-size="18px" data-weight="fill">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">Star</span>
+</div>
+<div class="text-[#ffbf00]" data-icon="Star" data-size="18px" data-weight="fill">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">Star</span>
+</div>
+<div class="text-[#ffbf00]" data-icon="Star" data-size="18px" data-weight="fill">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">Star</span>
+</div>
+<div class="text-[#ffbf00]" data-icon="Star" data-size="18px" data-weight="regular">
+<span class="material-symbols-outlined">Star</span>
+</div>
+</div>
+<p class="text-white text-base font-normal leading-normal">1,248 reviews</p>
+</div>
+<div class="grid min-w-[200px] max-w-[400px] flex-1 grid-cols-[20px_1fr_40px] items-center gap-y-3">
+<p class="text-white text-sm font-normal leading-normal">5</p>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-[#6b5c2e]"><div class="rounded-full bg-[#ffbf00]" style="width: 84%;"></div></div>
+<p class="text-[#cebe8d] text-sm font-normal leading-normal text-right">84%</p>
+<p class="text-white text-sm font-normal leading-normal">4</p>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-[#6b5c2e]"><div class="rounded-full bg-[#ffbf00]" style="width: 12%;"></div></div>
+<p class="text-[#cebe8d] text-sm font-normal leading-normal text-right">12%</p>
+<p class="text-white text-sm font-normal leading-normal">3</p>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-[#6b5c2e]"><div class="rounded-full bg-[#ffbf00]" style="width: 2%;"></div></div>
+<p class="text-[#cebe8d] text-sm font-normal leading-normal text-right">2%</p>
+<p class="text-white text-sm font-normal leading-normal">2</p>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-[#6b5c2e]"><div class="rounded-full bg-[#ffbf00]" style="width: 1%;"></div></div>
+<p class="text-[#cebe8d] text-sm font-normal leading-normal text-right">1%</p>
+<p class="text-white text-sm font-normal leading-normal">1</p>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-[#6b5c2e]"><div class="rounded-full bg-[#ffbf00]" style="width: 1%;"></div></div>
+<p class="text-[#cebe8d] text-sm font-normal leading-normal text-right">1%</p>
+</div>
+</div>
+<div class="pb-3">
+<div class="flex border-b border-[#6b5c2e] px-4 gap-8">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-[#ffbf00] text-white pb-[13px] pt-4" href="#">
+<p class="text-white text-sm font-bold leading-normal tracking-[0.015em] font-label-caps uppercase">All Reviews</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#cebe8d] pb-[13px] pt-4" href="#">
+<p class="text-[#cebe8d] text-sm font-bold leading-normal tracking-[0.015em] font-label-caps uppercase">Cozy Vibe</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#cebe8d] pb-[13px] pt-4" href="#">
+<p class="text-[#cebe8d] text-sm font-bold leading-normal tracking-[0.015em] font-label-caps uppercase">Work &amp; Study</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#cebe8d] pb-[13px] pt-4" href="#">
+<p class="text-[#cebe8d] text-sm font-bold leading-normal tracking-[0.015em] font-label-caps uppercase">Coffee Quality</p>
+</a>
+</div>
+</div>
+<!-- Main Review Feed with Custom Glassmorphism Styling -->
+<main class="flex flex-col gap-6 py-6 espresso-void">
+<!-- Review Card 1: Luxury Vibe -->
+<div class="glass-card rim-light espresso-gradient rounded-xxl p-8 flex flex-col gap-6 relative overflow-hidden group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="relative">
+<div class="absolute inset-0 bg-primary-container/20 rounded-full blur-md opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-14 border-2 border-outline-variant relative z-10" data-alt="A portrait of a chic, sophisticated woman with modern style, posing in a warm, amber-lit luxury interior. The lighting is low-key and cinematic with golden highlights reflecting off glass surfaces. The overall aesthetic is wealthy, serene, and fits the interstellar future luxury lounge theme of The Brew Haven." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDkbGXl6sq09qViBVcudbICkI6yQ5HGGpU7PjKDo0zyq-1zN2BOS_6BqJgLETnoLSpDRJxoPonlxXCOaQyUit9WIQAkwIScPr_xfES4bH7vdd5qxn_lqzldWXbpPHJKBUQtescvJb5LOQo2EZEu_K1zhuS8SG75XOKTyUNYYZHgnYzBQkQxCu2B91ALHFKkPj4e_k7WavE8fGtBaG2yoOVFKvZaa5czVA62Il4heDhdGzImJhCmxnr6znBY-lCNC502rgaLAJwwrazs");'></div>
+</div>
+<div>
+<h4 class="text-white text-lg font-bold font-display-lg leading-tight">Elena Vance</h4>
+<div class="flex items-center gap-2">
+<p class="text-on-surface-variant text-xs font-label-caps tracking-widest uppercase">Verified Haven Guest</p>
+<span class="size-1 rounded-full bg-primary"></span>
+<p class="text-on-surface-variant text-xs">2 days ago</p>
+</div>
+</div>
+</div>
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined text-primary-container amber-glow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container amber-glow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container amber-glow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container amber-glow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container amber-glow" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<blockquote class="text-on-surface text-lg font-body-lg italic leading-relaxed">
+                                "The holographic decor and glassmorphic panels create such a luxury atmosphere. It literally feels like stepping into a cinematic sanctuary. Most affordable premium coffee in the city for this level of experience!"
+                            </blockquote>
+<div class="flex gap-6 items-center border-t border-outline-variant/30 pt-4">
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors text-sm">
+<span class="material-symbols-outlined text-[20px]">thumb_up</span>
+<span>42 Helpful</span>
+</button>
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-error transition-colors text-sm">
+<span class="material-symbols-outlined text-[20px]">flag</span>
+<span>Report</span>
+</button>
+</div>
+</div>
+<!-- Review Card 2: Work/Study Focus -->
+<div class="glass-card rim-light espresso-gradient rounded-xxl p-8 flex flex-col gap-6 relative overflow-hidden group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-14 border-2 border-outline-variant" data-alt="A portrait of a focused male creative professional, wearing minimalist glasses, in a workspace illuminated by soft blue and amber neon accents. The background shows blurred holographic displays and high-end furniture. The lighting is cinematic, highlighting his expression of deep concentration." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDhuCF-zJX-zot0KiEgG3vTLwBsP1Ce5vnv15_ePN5zA3sBQwKuVJWzOz1dGB1XV4Krjd3iL81opekGdfDSa4dxZOrwL7adfo7Pjv6YH1sV7_PUXEv2BsD90kl4iZs697B2QhZoTfWJr3l8l_sEW4lmr3xRsJNMm2UTP5gopR4tgeBm6kZ76iDMVYddYgKDbPo9xqtydwj2cBiyweQ6c5WLtduq1fNZQtl6faKCUZk-pzhlhFq4bKC4mknese7SaA0-UzJyaNck6m4-");'></div>
+<div>
+<h4 class="text-white text-lg font-bold font-display-lg leading-tight">Julian Thorne</h4>
+<div class="flex items-center gap-2">
+<p class="text-on-surface-variant text-xs font-label-caps tracking-widest uppercase">Havener Since 2023</p>
+<span class="size-1 rounded-full bg-primary"></span>
+<p class="text-on-surface-variant text-xs">1 week ago</p>
+</div>
+</div>
+</div>
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined text-primary-container amber-glow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container amber-glow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container amber-glow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container amber-glow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container amber-glow" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<blockquote class="text-on-surface text-lg font-body-lg italic leading-relaxed">
+                                "Perfect work/study vibe. The lighting is glowing and the seating is incredibly cozy—like custom aerospace furniture. I’ve never found another place that balances high-end aesthetics with genuine productivity so well."
+                            </blockquote>
+<div class="flex flex-wrap gap-2 mt-2">
+<span class="px-3 py-1 bg-surface-container-high rounded-full text-xs text-primary border border-primary/20">Gigabit WiFi</span>
+<span class="px-3 py-1 bg-surface-container-high rounded-full text-xs text-primary border border-primary/20">Silent Zones</span>
+<span class="px-3 py-1 bg-surface-container-high rounded-full text-xs text-primary border border-primary/20">Ergonomic Seating</span>
+</div>
+<div class="flex gap-6 items-center border-t border-outline-variant/30 pt-4">
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors text-sm">
+<span class="material-symbols-outlined text-[20px]">thumb_up</span>
+<span>28 Helpful</span>
+</button>
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-error transition-colors text-sm">
+<span class="material-symbols-outlined text-[20px]">flag</span>
+<span>Report</span>
+</button>
+</div>
+</div>
+<!-- Review Card 3: Quality Emphasis -->
+<div class="glass-card rim-light espresso-gradient rounded-xxl p-8 flex flex-col gap-6 relative overflow-hidden group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-14 border-2 border-outline-variant" data-alt="A portrait of a young woman with a thoughtful, happy expression, enjoying a latte in a futuristic, glass-walled cafe. The sunset light from outside Jodhpur city creates a deep orange and blue contrast. Her skin glows with warm highlights, and the background features intricate coffee brewing apparatus that looks like interstellar technology." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC7a3YfxL7VWaz_3g1-mutXwDm-zEFF2JrZOaYIV-fcV7iPxqJoL1bYZxmKVWsWoXvNnyEbAVJzRA-205aeYnNI07mUImIWyO7pD8zqep2pG8ww9h16qBH_J5MKpAKT9GkCS1cVmJeTQ8jqQHOuu6XkI_xl7AOQF4Hz7Xfzmlqi_KASNRfg6JDyO9KY-xIvC7-Zh8B7B3_8LqFi4b8wZ3s3P2ENctP22GWIWXk8qOVBmLq0j81RK844sa8Rd0PUnoWKnfxGiEEEeA6n");'></div>
+<div>
+<h4 class="text-white text-lg font-bold font-display-lg leading-tight">Sophia Chen</h4>
+<div class="flex items-center gap-2">
+<p class="text-on-surface-variant text-xs font-label-caps tracking-widest uppercase">Local Guide • Level 8</p>
+<span class="size-1 rounded-full bg-primary"></span>
+<p class="text-on-surface-variant text-xs">2 weeks ago</p>
+</div>
+</div>
+</div>
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined text-primary-container amber-glow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container amber-glow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container amber-glow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container amber-glow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container amber-glow" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<blockquote class="text-on-surface text-lg font-body-lg italic leading-relaxed">
+                                "The staff is amazing and the aesthetic is top-rated material. But the real star is the coffee—Anti-Gravity blend is a revelation. I've been to cafes all over the world, but this is a true hidden gem in Jodhpur."
+                            </blockquote>
+<div class="flex gap-6 items-center border-t border-outline-variant/30 pt-4">
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors text-sm">
+<span class="material-symbols-outlined text-[20px]">thumb_up</span>
+<span>35 Helpful</span>
+</button>
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-error transition-colors text-sm">
+<span class="material-symbols-outlined text-[20px]">flag</span>
+<span>Report</span>
+</button>
+</div>
+</div>
+</main>
+<div class="flex justify-center p-8">
+<button class="bg-primary text-on-primary font-bold px-8 py-4 rounded-xl hover:scale-[1.02] active:scale-[0.98] transition-all shadow-lg shadow-primary-container/20 font-label-caps uppercase tracking-widest">
+                            Load 250+ More Reviews
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>
